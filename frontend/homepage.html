@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tutor Project — Home</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+
+<body>
+    <main class="container">
+
+
+        <header class="topbar">
+            <div class="brand">
+                <h1>Personalized Tutor<span class="dot">.</span></h1>
+                <p class="tag">Learn anything, your way</p>
+            </div>
+
+            <div class="actions">
+                <span id="welcomeName" class="welcome">Hello</span>
+                <button id="logoutBtn" class="btn ghost">Logout</button>
+            </div>
+        </header>
+
+
+        <section id="continueSection" class="card continue-card hidden">
+            <div>
+                <div class="small">Continue where you left off</div>
+                <h2 id="continueTopic">—</h2>
+                <div id="continueProf" class="muted">Proficiency: —</div>
+            </div>
+            <div class="card-actions">
+                <button id="continueBtn" class="btn">Continue</button>
+                <button id="startNewBtn" class="btn ghost">Start something new</button>
+            </div>
+        </section>
+
+        <!-- Intent Section -->
+        <section id="intentSection" class="card intent-card">
+            <div class="intent-icon">🌱</div>
+
+            <h2 class="intent-title">What would you like to learn today?</h2>
+            <p class="intent-sub">
+                Type anything you’re curious about — we’ll turn it into something fun and interactive.
+            </p>
+
+            <input id="interestInput" type="text"
+                placeholder="e.g. Algebra, Driving theory, Public speaking, Photography…">
+
+            <button id="startLearningBtn" class="btn primary">
+                Let’s Begin →
+            </button>
+
+            <p id="intentError" class="error small"></p>
+
+            <p class="intent-hint muted small">
+                You can change or explore something new anytime.
+            </p>
+        </section>
+
+        <footer class="footer muted">
+            <small>Powered by AI • Learn at your own pace 🌿</small>
+        </footer>
+
+    </main>
+
+    <script src="homepage.js"></script>
+</body>
+
+</html>

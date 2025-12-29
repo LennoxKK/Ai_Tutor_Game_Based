@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutor Project</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LOGIN -->
+        <section id="loginSection">
+            <h2>Welcome 🌱</h2>
+            <p class="subtitle">Login to continue learning</p>
+
+            <form id="loginForm">
+                <label>Username</label>
+                <input type="text" id="loginUsername" required>
+
+                <label>Password</label>
+                <input type="password" id="loginPassword" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <div class="status-message">
+                Are you new here?
+                <a id="goRegister">Create an account</a>
+            </div>
+
+            <p id="loginMsg" class="message"></p>
+        </section>
+
+        <!-- REGISTER -->
+        <section id="registerSection" class="hidden">
+            <h2>Join Us 🌿</h2>
+            <p class="subtitle">Create your learning account</p>
+
+            <form id="registerForm">
+                <label>Username</label>
+                <input type="text" id="regUsername" required>
+
+                <label>Password</label>
+                <input type="password" id="regPassword" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="regConfirmPassword" required>
+
+                <button type="submit">Register</button>
+            </form>
+
+            <div class="status-message">
+                Already registered?
+                <a id="goLogin">Proceed to login</a>
+            </div>
+
+            <p id="registerMsg" class="message"></p>
+        </section>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+
+</html>
